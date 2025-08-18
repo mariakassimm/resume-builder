@@ -1,12 +1,50 @@
-# React + Vite
+# Resume Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, customizable resume builder built with **React**, **Tailwind CSS**, and **Clerk** for authentication.  
+Users can create professional resumes with live previews, rich text editing, and export them as **PDF** or **Image**.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- User authentication using **Clerk**  
+- Create and edit resumes with rich text fields: Education, Expertise, Languages, Summary, Work Experience, References  
+- Customize resume appearance:  
+  - Background color  
+  - Font family, size, weight, and color  
+- Upload profile picture  
+- Live resume preview  
+- Export resume as **PDF** or **Image**  
+- Fully responsive design  
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- **Frontend:** React 18, React Router v7, Tailwind CSS  
+- **Authentication:** Clerk  
+- **Rich Text Editing:** React Quill  
+- **Export:** html2canvas, jsPDF  
+- **Icons:** React Icons  
+- **Bundler:** Vite  
+
+---
+
+---
+
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone <your-repo-url>
+cd ai-resume-builder
+
+Create a .env.local file in the root directory and add your environment variables:
+VITE_CLERK_FRONTEND_API=<your-clerk-frontend-api>
+
+Start the development server:
+npm run dev
+Open http://localhost:5173 in your browser.
+
+
