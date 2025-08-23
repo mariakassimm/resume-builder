@@ -37,7 +37,7 @@ Users can create professional resumes with live previews, rich text editing, and
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/mariakassimm/resume-builder.git
 cd ai-resume-builder
 
 Create a .env.local file in the root directory and add your environment variables:
